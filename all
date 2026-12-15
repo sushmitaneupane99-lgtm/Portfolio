@@ -1,0 +1,35 @@
+SUSHMITA NEUPANE — COMPLETE PORTFOLIO
+====================================
+
+Project contents
+- index.html: responsive personal portfolio website
+- assets/: photographs, CV PDF, experience-letter previews and supporting documents
+- assets/Sushmita_Neupane_CV.pdf: downloadable one-page professional CV
+- assets/documents/: original employment reference PDFs
+
+Career timeline
+- Junior Accountant, Buddha Power Electro System: 05 May 2020 – 17 January 2022
+- Accountant, Tuna Technology Pvt. Ltd.: 25 January 2022 – 22 January 2025
+- Dynamic Technosoft career start: 16 December 2025 (Poush 1, 2082 B.S.) as Customer Relation Officer
+- Current position: Customer Relation Manager, Dynamic Technosoft
+
+CV access
+- Homepage hero: Download CV
+- Navigation: CV section
+- CV section: View CV and Download PDF
+- Contact section: Download CV
+
+IMPORTANT DEPLOYMENT
+1. Extract this ZIP.
+2. Upload/import the COMPLETE extracted folder contents to Vercel.
+3. index.html must be at the project root.
+4. Keep the entire assets folder alongside index.html.
+5. Do not upload index.html alone; the CV, images and experience-letter PDFs are stored in assets/.
+
+The portfolio package is self-contained. The website links to the CV using a relative same-site path:
+./assets/Sushmita_Neupane_CV.pdf
+
+CAREER START DATE
+Overall career start: 05 May 2020 at Buddha Power Electro System (Junior Accountant).
+Dynamic Technosoft joining date remains 16 December 2025 (01 Poush 2082 B.S.).
+CV photo: assets/sushmita-profile-photo.jpg
